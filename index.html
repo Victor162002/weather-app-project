@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <!-- Search Bar Section -->
+      <div class="search">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Enter city name..."
+          spellcheck="false"
+        />
+        <button id="search-btn">🔍</button>
+      </div>
+
+      <!-- Error Message (Hidden by default) -->
+      <div class="error" id="error-msg" style="display: none">
+        <p>Invalid city name. Please try again.</p>
+      </div>
+
+      <!-- Weather Display Section (Hidden until searched) -->
+      <div class="weather" id="weather-display">
+        <h1 class="temp" id="temp-value">--°C</h1>
+        <h2 class="city" id="city-value">City Name</h2>
+
+        <div class="details">
+          <div class="col">
+            <div>
+              <p class="humidity" id="humidity-value">--%</p>
+              <p>Humidity</p>
+            </div>
+          </div>
+          <div class="col">
+            <div>
+              <p class="wind" id="wind-value">-- km/h</p>
+              <p>Wind Speed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
